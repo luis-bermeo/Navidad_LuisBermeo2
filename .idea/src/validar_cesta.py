@@ -17,8 +17,10 @@ cesta = {}
 
 while True:
     p = input("\nProducto (ENTER para terminar): ").strip()
+
     if p == "":
         break
+
     c = int(input("Cantidad: "))
 
     if p not in stock:
