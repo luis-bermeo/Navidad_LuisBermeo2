@@ -1,0 +1,18 @@
+{
+  "Chocolate": {
+    "precio": 2.5,
+    "stock": 8
+  },
+  "Turron": {
+    "precio": 3.0,
+    "stock": 8
+  },
+  "Galletas": {
+    "precio": 1.2,
+    "stock": 15
+  },
+  "Cacao": {
+    "precio": 4.5,
+    "stock": 4
+  }
+}
